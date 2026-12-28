@@ -18,8 +18,8 @@ const projects = [
       "A workspace management project built while exploring backend architecture, authentication, and data management.",
     stack: ["NestJS", "TypeScript", "PostgreSQL", "Prisma"],
     href: "https://github.com/Tunez666/LifeTreeTs",
-    status: "In Development",
-    statusType: "development",
+    status: "Completed",
+    statusType: "completed",
   },
   {
     number: "02",
@@ -51,8 +51,8 @@ const projects = [
       "An offline-first home medicine cabinet app for tracking medication supplies, expiration dates, and reminders, with privacy-focused local storage.",
     stack: ["Kotlin", "Android"],
     href: "https://github.com/Tunez666/MedKit",
-    status: "In Development",
-    statusType: "development",
+    status: "Completed",
+    statusType: "completed",
   },
   {
     number: "05",
@@ -62,8 +62,8 @@ const projects = [
       "A local OCR utility developed with AI coding assistance to streamline repetitive work. Uses PaddleOCR to extract short codes, usernames, and numbers from screen captures, with image preprocessing and editable recognition results.",
     stack: ["Python", "PaddleOCR", "PP-OCRv5", "AI-assisted Development"],
     href: "https://github.com/Tunez666/LocalOCR",
-    status: "In Development",
-    statusType: "development",
+    status: "Completed",
+    statusType: "completed",
   },
 ];
 
