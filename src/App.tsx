@@ -43,6 +43,28 @@ const projects = [
     status: "Completed",
     statusType: "completed",
   },
+  {
+    number: "04",
+    name: "MedKit",
+    type: "ANDROID · HEALTHCARE",
+    description:
+      "An offline-first home medicine cabinet app for tracking medication supplies, expiration dates, and reminders, with privacy-focused local storage.",
+    stack: ["Kotlin", "Android"],
+    href: "https://github.com/Tunez666/MedKit",
+    status: "In Development",
+    statusType: "development",
+  },
+  {
+    number: "05",
+    name: "LocalOCR",
+    type: "AI-ASSISTED · WORKFLOW AUTOMATION",
+    description:
+      "A local OCR utility developed with AI coding assistance to streamline repetitive work. Uses PaddleOCR to extract short codes, usernames, and numbers from screen captures, with image preprocessing and editable recognition results.",
+    stack: ["Python", "PaddleOCR", "PP-OCRv5", "AI-assisted Development"],
+    href: "https://github.com/Tunez666/LocalOCR",
+    status: "In Development",
+    statusType: "development",
+  },
 ];
 
 
